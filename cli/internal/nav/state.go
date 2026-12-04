@@ -3,7 +3,7 @@ package nav
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/failure"
 )
 
 // DocumentState is what is on screen right now, independent of *which*

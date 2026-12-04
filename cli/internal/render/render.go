@@ -1,8 +1,8 @@
 package render
 
 import (
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // RowKind is what kind of Siren part a Row renders. Mirrors the KIND_*

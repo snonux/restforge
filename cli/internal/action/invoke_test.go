@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/action"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 func TestDecliningSendsNothingAndClearsTheQuestion(t *testing.T) {

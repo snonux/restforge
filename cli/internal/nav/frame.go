@@ -1,8 +1,8 @@
 package nav
 
 import (
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // frame is one entry on the navigation stack: a document, the backend it

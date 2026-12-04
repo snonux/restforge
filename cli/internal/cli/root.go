@@ -7,9 +7,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/snonux/restforge/cli/internal/config"
-	"github.com/snonux/restforge/cli/internal/tui"
-	"github.com/snonux/restforge/cli/internal/version"
+	"git.buetow.org/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/tui"
+	"git.buetow.org/restforge/cli/internal/version"
 )
 
 // newRoot builds the root command and its persistent flags. Split out from

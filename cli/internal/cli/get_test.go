@@ -14,8 +14,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
 )
 
 // rootSiren is a small Siren root: two properties, one embedded sub-entity,

@@ -5,8 +5,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // summaryProperties is how many of an embedded entity's properties to

@@ -7,7 +7,7 @@ import (
 	"github.com/charmbracelet/bubbles/list"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // homeTabBinding and homeEnterBinding are Home's own two key bindings, kept

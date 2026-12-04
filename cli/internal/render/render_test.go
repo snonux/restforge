@@ -21,9 +21,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/render"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // testBackend stands in for whatever backend a document was rendered

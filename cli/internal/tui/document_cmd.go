@@ -3,8 +3,8 @@ package tui
 import (
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/render"
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // documentQuickSavedMsg reports that Document's call to Session.SaveQuick

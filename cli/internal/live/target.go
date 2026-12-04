@@ -1,6 +1,6 @@
 package live
 
-import "github.com/snonux/restforge/cli/internal/siren"
+import "git.buetow.org/restforge/cli/internal/siren"
 
 // ShouldWatch decides whether an action's response is something to follow.
 // Either signal is enough: the status code, or the entity's own account.

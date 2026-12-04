@@ -18,9 +18,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
-	"github.com/snonux/restforge/cli/internal/quick"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/quick"
 )
 
 const (

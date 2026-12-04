@@ -9,7 +9,7 @@ import (
 	"maps"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/action"
 )
 
 func TestSafeMethodsAreSafe(t *testing.T) {

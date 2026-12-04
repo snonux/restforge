@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/failure"
 )
 
 // TestFailureError checks Error()'s formatting, including the zero Status

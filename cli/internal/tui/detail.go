@@ -21,7 +21,7 @@ package tui
 import (
 	"github.com/charmbracelet/bubbles/viewport"
 
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // detailModel is the Detail screen's own state: one bubbles/viewport.Model

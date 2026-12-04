@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/live"
 )
 
 // The same failure one step later: the thing being polled turns out not to

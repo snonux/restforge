@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/backend"
 )
 
 // TestNormalise mirrors the "normalisation" group in

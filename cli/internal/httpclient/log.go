@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/urlresolve"
+	"git.buetow.org/restforge/cli/internal/urlresolve"
 )
 
 // logResponse records what came back. Every response header is logged

@@ -7,10 +7,10 @@ import (
 	"github.com/charmbracelet/bubbles/list"
 	"github.com/charmbracelet/bubbles/spinner"
 
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/nav"
-	"github.com/snonux/restforge/cli/internal/render"
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/nav"
+	"git.buetow.org/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // documentSource is the subset of *internal/session.Session the Document

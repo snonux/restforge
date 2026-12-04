@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/failure"
 )
 
 // usageError wraps err as an [*ExitError] with code [ExitUsage]: the command

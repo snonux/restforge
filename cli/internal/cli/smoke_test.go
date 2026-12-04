@@ -20,7 +20,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/version"
+	"git.buetow.org/restforge/cli/internal/version"
 )
 
 // moduleRoot is the cli/ directory (the module root), resolved from this

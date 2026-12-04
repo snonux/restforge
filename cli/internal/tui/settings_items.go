@@ -8,7 +8,7 @@ import (
 	"github.com/charmbracelet/bubbles/list"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/backend"
 )
 
 // settingsBackendItem adapts backend.Backend to list.Item for the Settings

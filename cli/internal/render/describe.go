@@ -3,7 +3,7 @@ package render
 import (
 	"strings"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // Describe builds a one-line, generic summary of every property on

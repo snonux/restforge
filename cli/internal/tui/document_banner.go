@@ -6,8 +6,8 @@
 package tui
 
 import (
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/nav"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/nav"
 )
 
 // failureBannerView renders the failure banner laid over the row list --

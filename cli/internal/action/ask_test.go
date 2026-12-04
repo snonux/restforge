@@ -6,8 +6,8 @@ package action_test
 import (
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/action"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 func TestHasPendingTracksAskAction(t *testing.T) {

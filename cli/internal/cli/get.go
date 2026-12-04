@@ -6,12 +6,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/render"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // newGetCmd builds the `restforge get` one-shot subcommand: fetch a Siren

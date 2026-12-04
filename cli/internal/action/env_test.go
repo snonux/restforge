@@ -17,10 +17,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/action"
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // route is one canned reply, keyed by "METHOD /path" in env's route table.

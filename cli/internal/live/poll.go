@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // poll fires one poll. Mirrors poll in live.js/live_service.dart. Runs on

@@ -15,9 +15,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
-	"github.com/snonux/restforge/cli/internal/quick"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/quick"
 )
 
 // withQuickConfig points config at a fresh, empty temp file for one test,

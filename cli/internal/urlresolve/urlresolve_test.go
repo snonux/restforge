@@ -12,7 +12,7 @@ package urlresolve_test
 import (
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/urlresolve"
+	"git.buetow.org/restforge/cli/internal/urlresolve"
 )
 
 const rfcBase = "http://a/b/c/d;p?q"

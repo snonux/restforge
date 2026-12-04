@@ -12,7 +12,7 @@ package main
 import (
 	"os"
 
-	"github.com/snonux/restforge/cli/internal/cli"
+	"git.buetow.org/restforge/cli/internal/cli"
 )
 
 func main() {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // FieldAnswer is a value given for one field by voice/text, matched to it

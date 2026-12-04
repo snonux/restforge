@@ -11,7 +11,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 func fixtureCoolAction() siren.Action {

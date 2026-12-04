@@ -13,7 +13,7 @@ package tui
 import (
 	"github.com/charmbracelet/bubbles/textinput"
 
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // valuePromptModel is the ValuePrompt screen's own state: one

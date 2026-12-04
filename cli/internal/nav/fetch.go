@@ -3,9 +3,9 @@ package nav
 import (
 	"context"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // OpenRoot opens be at its base URL, replacing whatever backend and stack

@@ -3,9 +3,9 @@ package session
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/nav"
-	"github.com/snonux/restforge/cli/internal/quick"
-	"github.com/snonux/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/nav"
+	"git.buetow.org/restforge/cli/internal/quick"
+	"git.buetow.org/restforge/cli/internal/render"
 )
 
 // SaveQuick saves row as a shortcut, or explains why it cannot be one -- see

@@ -3,8 +3,8 @@ package quick
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
 )
 
 // BackendFor resolves item against the configured backends, by base URL --

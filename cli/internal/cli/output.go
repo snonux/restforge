@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/snonux/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/render"
 )
 
 // This file holds the output-formatting helpers shared by the one-shot

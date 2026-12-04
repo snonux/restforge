@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/render"
 )
 
 // TestRowLine pins the shared row-to-line format that restforge get prints

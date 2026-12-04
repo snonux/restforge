@@ -17,10 +17,10 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // plainErrRequester always fails with a plain error, never a

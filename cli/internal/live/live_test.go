@@ -30,12 +30,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/live"
-	"github.com/snonux/restforge/cli/internal/siren"
-	"github.com/snonux/restforge/cli/internal/urlresolve"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/urlresolve"
 )
 
 const base = "http://host.example/"

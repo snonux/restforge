@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/snonux/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/config"
 )
 
 // Warnf is called with a formatted message whenever Add or Save degrades

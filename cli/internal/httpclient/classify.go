@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/snonux/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/failure"
 )
 
 // classifyStatus maps an HTTP status onto a failure.Kind, or isFailure=false

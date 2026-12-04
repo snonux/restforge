@@ -8,7 +8,7 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/snonux/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/backend"
 )
 
 // fileFormat is the on-disk TOML shape: a top-level array of tables named

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // WaitForLive is the blocking variant of a watch, for the one-shot CLI: it

@@ -52,9 +52,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/urlresolve"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/urlresolve"
 )
 
 // GetTimeout is the budget a GET/HEAD gets before it is reported as

@@ -8,13 +8,13 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/snonux/restforge/cli/internal/action"
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/live"
-	"github.com/snonux/restforge/cli/internal/nav"
-	"github.com/snonux/restforge/cli/internal/quick"
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/nav"
+	"git.buetow.org/restforge/cli/internal/quick"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // newQuickCmd builds the `restforge quick` parent and its three one-shot

@@ -10,7 +10,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/failure"
 )
 
 // TestFailureKindFallsBackToTheSharedKind checks that a plain,

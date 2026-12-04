@@ -7,7 +7,7 @@ import (
 	"github.com/charmbracelet/bubbles/list"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/render"
 )
 
 // documentRowItem adapts render.Row to list.Item for the Document screen's

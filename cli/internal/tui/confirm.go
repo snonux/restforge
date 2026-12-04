@@ -14,7 +14,7 @@
 // document_update.go and settings.go/settings_update.go use.
 package tui
 
-import "github.com/snonux/restforge/cli/internal/session"
+import "git.buetow.org/restforge/cli/internal/session"
 
 // confirmView renders the yes/no modal for q, framed in OverlayBorderStyle
 // so it reads as the same kind of thing ValuePrompt and (once task 731

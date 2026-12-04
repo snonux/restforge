@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/snonux/restforge/cli/internal/version"
+	"git.buetow.org/restforge/cli/internal/version"
 )
 
 // newVersionCmd builds the `restforge version` subcommand, which prints

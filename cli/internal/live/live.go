@@ -6,9 +6,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // PollInterval is how often to ask. Ten seconds is frequent enough that a

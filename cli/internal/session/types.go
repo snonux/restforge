@@ -1,6 +1,6 @@
 package session
 
-import "github.com/snonux/restforge/cli/internal/failure"
+import "git.buetow.org/restforge/cli/internal/failure"
 
 // DetailView is a value opened for full reading -- the result of
 // Session.Activate on a render.DetailTarget row. Carries the value itself,

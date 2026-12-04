@@ -3,7 +3,7 @@ package live
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // stateText is the state property as a string, and whether it was present

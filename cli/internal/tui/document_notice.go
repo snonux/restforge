@@ -9,7 +9,7 @@ package tui
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // noticeBannerView renders whatever Session.Notice currently holds, laid

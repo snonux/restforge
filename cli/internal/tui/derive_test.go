@@ -3,7 +3,7 @@ package tui
 import (
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // fakeScreenSource is deriveScreen's test double for screenSource -- see

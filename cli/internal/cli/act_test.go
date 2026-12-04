@@ -16,7 +16,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/backend"
 )
 
 // actServer is a configurable Siren fixture for act tests. jobReply is what

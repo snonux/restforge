@@ -1,6 +1,6 @@
 package tui
 
-import "github.com/snonux/restforge/cli/internal/session"
+import "git.buetow.org/restforge/cli/internal/session"
 
 // screenSource is the subset of *internal/session.Session deriveScreen
 // reads: just the two overlay accessors. Declared as its own interface

@@ -45,7 +45,7 @@ package tui
 import (
 	"github.com/charmbracelet/bubbles/list"
 
-	"github.com/snonux/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/backend"
 )
 
 // settingsMode is which half of the screen is showing: the backend list, or

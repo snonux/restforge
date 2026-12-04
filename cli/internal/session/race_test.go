@@ -23,13 +23,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/action"
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/httpclient"
-	"github.com/snonux/restforge/cli/internal/live"
-	"github.com/snonux/restforge/cli/internal/nav"
-	"github.com/snonux/restforge/cli/internal/render"
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/httpclient"
+	"git.buetow.org/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/nav"
+	"git.buetow.org/restforge/cli/internal/render"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // slowClient wraps a *fakeClient with a small, fixed delay before every

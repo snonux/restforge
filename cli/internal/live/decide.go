@@ -3,7 +3,7 @@ package live
 import (
 	"time"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // verdict is what a poll reply says about w's job, before any deadline

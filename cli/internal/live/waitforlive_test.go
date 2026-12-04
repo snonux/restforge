@@ -3,8 +3,8 @@ package live_test
 import (
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/live"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // WaitForLive's blocking loop is driven by real time (time.Sleep), so the

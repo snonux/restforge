@@ -3,7 +3,7 @@ package action
 import (
 	"fmt"
 
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // ConfirmationText is what the user reads before confirming an unsafe

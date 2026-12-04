@@ -1,6 +1,6 @@
 package render
 
-import "github.com/snonux/restforge/cli/internal/backend"
+import "git.buetow.org/restforge/cli/internal/backend"
 
 // RowTarget is what activating a Row does. This is Go's nearest equivalent
 // to the sealed RowTarget hierarchy in render_service.dart: an unexported

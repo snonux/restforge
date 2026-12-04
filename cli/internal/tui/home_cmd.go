@@ -3,10 +3,10 @@ package tui
 import (
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/backend"
-	"github.com/snonux/restforge/cli/internal/config"
-	"github.com/snonux/restforge/cli/internal/quick"
-	"github.com/snonux/restforge/cli/internal/session"
+	"git.buetow.org/restforge/cli/internal/backend"
+	"git.buetow.org/restforge/cli/internal/config"
+	"git.buetow.org/restforge/cli/internal/quick"
+	"git.buetow.org/restforge/cli/internal/session"
 )
 
 // homeQuickRow pairs one saved shortcut with the backend it currently

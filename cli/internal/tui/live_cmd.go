@@ -26,7 +26,7 @@ import (
 	"github.com/charmbracelet/bubbles/spinner"
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/snonux/restforge/cli/internal/live"
+	"git.buetow.org/restforge/cli/internal/live"
 )
 
 // liveTickMsg reports that a live watch's poll timer has fired. fn is

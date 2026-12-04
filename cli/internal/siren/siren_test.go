@@ -15,8 +15,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/restforge/cli/internal/failure"
-	"github.com/snonux/restforge/cli/internal/siren"
+	"git.buetow.org/restforge/cli/internal/failure"
+	"git.buetow.org/restforge/cli/internal/siren"
 )
 
 // docJSON mirrors the DOC/docJson fixture shared by both source test
