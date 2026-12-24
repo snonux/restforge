@@ -1,6 +1,7 @@
 package siren
 
 import (
+	"bytes"
 	"encoding/json"
 	"fmt"
 
@@ -24,8 +25,8 @@ import (
 // package instead, so its never-panic guarantee is tested at that boundary
 // too.
 func ParseDocument(body []byte) (Entity, error) {
-	var decoded any
-	if err := json.Unmarshal(body, &decoded); err != nil {
+	decoded, err := decodeJSON(body)
+	if err != nil {
 		return Entity{}, &failure.Failure{
 			Kind:    failure.Parse,
 			Message: fmt.Sprintf("invalid JSON: %v", err),
@@ -39,4 +40,24 @@ func ParseDocument(body []byte) (Entity, error) {
 		}
 	}
 	return EntityFromJSON(document), nil
+}
+
+// decodeJSON is json.Unmarshal into an any, except that a number stays a
+// json.Number, the digits the server wrote: an action sends a field's default
+// back, and a float64 would round an integer past 2^53 to a different one.
+// Matches parseBody in internal/httpclient, which decodes the documents this
+// app fetches and must not import this package.
+//
+// Only a Decoder can keep numbers, but it ignores whatever follows the first
+// value. Going through Unmarshal first keeps that an error.
+func decodeJSON(body []byte) (any, error) {
+	var whole json.RawMessage
+	if err := json.Unmarshal(body, &whole); err != nil {
+		return nil, err
+	}
+	decoder := json.NewDecoder(bytes.NewReader(whole))
+	decoder.UseNumber()
+	var decoded any
+	err := decoder.Decode(&decoded)
+	return decoded, err
 }

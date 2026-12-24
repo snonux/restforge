@@ -134,7 +134,7 @@ func judgeable(entity siren.Entity) bool {
 // budgetFor is the server's own staleness budget, with BudgetBuffer slack
 // added, or nil when the entity carried none. Mirrors budgetMs.
 func budgetFor(entity siren.Entity) *time.Duration {
-	stale, ok := entity.Properties["staleAfterSeconds"].(float64)
+	stale, ok := siren.AsNumber(entity.Properties["staleAfterSeconds"])
 	if !ok || stale <= 0 {
 		return nil
 	}
@@ -146,7 +146,8 @@ func budgetFor(entity siren.Entity) *time.Duration {
 // never panics regardless of the dynamic type on either side, unlike a bare
 // != between two `any` values, which panics if either side's dynamic type
 // turns out to be uncomparable (e.g. a decoded JSON array or object stood
-// in as an id).
+// in as an id). A numeric id is a json.Number, so it is compared by the digits
+// the server wrote: two ids a float64 would round together stay two jobs.
 func idsEqual(a, b any) bool {
 	return reflect.DeepEqual(a, b)
 }

@@ -1,6 +1,7 @@
 package siren
 
 import (
+	"encoding/json"
 	"fmt"
 	"strings"
 )
@@ -74,10 +75,27 @@ func asMethod(v any) string {
 	return "GET"
 }
 
+// AsNumber reads v as a number to compare or compute with, and reports
+// whether it is one. A decoded document carries numbers as json.Number (see
+// decodeJSON); an Entity built by hand may hold a float64. The result can be
+// rounded, so a value that is shown or sent back must come from v itself.
+// Exported for internal/live, which reads a number out of Properties too.
+func AsNumber(v any) (float64, bool) {
+	switch n := v.(type) {
+	case float64:
+		return n, true
+	case json.Number:
+		f, err := n.Float64()
+		return f, err == nil
+	default:
+		return 0, false
+	}
+}
+
 // identifierKey returns the identifyingProperties key that names
 // properties, or "" when none of them are present with a usable value.
-// "Usable" is a non-empty string or any JSON number (which decodes to
-// float64) -- mirrors identifier() in siren.js.
+// "Usable" is a non-empty string or any number, in either of the types
+// AsNumber describes -- mirrors identifier() in siren.js.
 func identifierKey(properties map[string]any) string {
 	for _, key := range identifyingProperties {
 		switch v := properties[key].(type) {
@@ -85,7 +103,7 @@ func identifierKey(properties map[string]any) string {
 			if v != "" {
 				return key
 			}
-		case float64:
+		case json.Number, float64:
 			return key
 		}
 	}
@@ -113,9 +131,9 @@ func label(title, name string, properties map[string]any, classes, rel []string)
 	}
 	if key := identifierKey(properties); key != "" {
 		// identifierKey has already established the value is a non-empty
-		// string or a float64 (JSON has no separate integer type); %v
-		// renders a whole-number float64 without a trailing ".0", and a
-		// string as itself, matching value.toString() in the Dart port.
+		// string or a number. %v renders a string as itself and a
+		// json.Number as the digits the server wrote, so a long id is
+		// neither rounded nor put in scientific notation.
 		return fmt.Sprintf("%v", properties[key])
 	}
 	if len(classes) > 0 {

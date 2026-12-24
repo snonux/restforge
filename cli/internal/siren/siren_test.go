@@ -12,6 +12,7 @@ package siren_test
 import (
 	"encoding/json"
 	"errors"
+	"fmt"
 	"strings"
 	"testing"
 
@@ -359,6 +360,26 @@ func TestParseDocument(t *testing.T) {
 		}
 	})
 
+	// The other cases in this file build their numbers by hand as float64. Off
+	// the wire a number is a json.Number, and everything that reads one must
+	// still recognise it.
+	t.Run("a number keeps the digits the server sent", func(t *testing.T) {
+		entity, err := siren.ParseDocument([]byte(`{"properties":{"id":9007199254740993,"apiVersion":20260101},
+			"actions":[{"fields":[{"name":"item","value":9007199254740993}]}]}`))
+		if err != nil {
+			t.Fatalf("ParseDocument() error = %v, want nil", err)
+		}
+		if got := fmt.Sprint(entity.Actions[0].Fields[0].Value); got != "9007199254740993" {
+			t.Errorf("field Value = %s, want 9007199254740993", got)
+		}
+		if got := entity.Label(); got != "9007199254740993" {
+			t.Errorf("Label() = %q, want the id, 9007199254740993", got)
+		}
+		if got := entity.VersionProblem(); !strings.Contains(got, "apiVersion 20260101,") {
+			t.Errorf("VersionProblem() = %q, want substring %q", got, "apiVersion 20260101,")
+		}
+	})
+
 	t.Run("invalid JSON syntax is a Parse failure, not a panic", func(t *testing.T) {
 		_, err := siren.ParseDocument([]byte("{not valid json"))
 		if err == nil {
@@ -373,8 +394,8 @@ func TestParseDocument(t *testing.T) {
 		}
 	})
 
-	t.Run("a JSON value that is not an object is a Parse failure", func(t *testing.T) {
-		for _, body := range []string{"[1,2,3]", `"just a string"`, "42", "null"} {
+	t.Run("a body that is not exactly one object is a Parse failure", func(t *testing.T) {
+		for _, body := range []string{"[1,2,3]", `"just a string"`, "42", "null", "{} {}"} {
 			_, err := siren.ParseDocument([]byte(body))
 			if err == nil {
 				t.Fatalf("body %q: error = nil, want a *failure.Failure", body)

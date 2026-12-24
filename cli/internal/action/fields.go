@@ -88,7 +88,9 @@ func FillFields(act siren.Action, confirmed bool, spoken *FieldAnswer, userValue
 //     (--field key=value), which stands in for a field without asking for
 //     it out loud -- it takes precedence over the server's own default
 //     below, but not over a confirmation or an explicitly asked-for value;
-//   - anything else takes the default the server declared in Value.
+//   - anything else takes the default the server declared in Value. A number
+//     there is a json.Number, so it is sent in the digits the server wrote; a
+//     float64 would be sent rounded, or as 1e+06.
 //
 // A required field with none of those is left out of the result here --
 // this function only fills what it safely can. Deciding whether that

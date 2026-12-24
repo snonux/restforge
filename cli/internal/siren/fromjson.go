@@ -2,12 +2,12 @@ package siren
 
 // ---------------------------------------------------------------------------
 // Building the typed model out of already-JSON-decoded values (map[string]any,
-// []any, and the JSON scalar types). Each *FromJSON function accepts the
-// dynamic value straight out of encoding/json's default decoding -- never
-// only a map -- because a malformed document might hand a sub-entity, a
-// link or an action anything at all (a string, a number, null); mirrors the
-// *.fromJson factories in flutter/lib/models/siren.dart, which take
-// `dynamic json` for the same reason.
+// []any, and the JSON scalar types, a number being a json.Number -- see
+// decodeJSON). Each *FromJSON function accepts the dynamic value straight out
+// of that decoding -- never only a map -- because a malformed document might
+// hand a sub-entity, a link or an action anything at all (a string, a number,
+// null); mirrors the *.fromJson factories in flutter/lib/models/siren.dart,
+// which take `dynamic json` for the same reason.
 // ---------------------------------------------------------------------------
 
 // FieldFromJSON builds a Field from a decoded JSON value, tolerating a

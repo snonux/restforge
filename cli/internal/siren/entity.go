@@ -67,13 +67,16 @@ func (e Entity) Label() string {
 // not making a claim this client can act on, and refusing to proceed
 // would break it against every server that never had the field.
 func (e Entity) VersionProblem() string {
-	version, ok := e.Properties["apiVersion"].(float64)
+	declared := e.Properties["apiVersion"]
+	version, ok := AsNumber(declared)
 	if !ok {
 		return ""
 	}
 	if version > float64(supportedAPIVersion) {
+		// declared, not version: a date-like 20260101 is shown as the server
+		// wrote it, where the float64 would read 2.0260101e+07.
 		return fmt.Sprintf("server speaks apiVersion %v, this app understands %v",
-			version, supportedAPIVersion)
+			declared, supportedAPIVersion)
 	}
 	return ""
 }

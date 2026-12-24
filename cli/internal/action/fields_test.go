@@ -12,6 +12,7 @@ import (
 	"testing"
 
 	"git.buetow.org/restforge/cli/internal/action"
+	"git.buetow.org/restforge/cli/internal/httpclient"
 	"git.buetow.org/restforge/cli/internal/siren"
 )
 
@@ -29,6 +30,32 @@ func TestServerSuppliedDefaultIsUsedWithoutAsking(t *testing.T) {
 	}
 	if got := e.sentBodies(); len(got) != 1 || got[0] != "text=jam" {
 		t.Errorf("sent bodies = %v, want [text=jam]", got)
+	}
+}
+
+// TestNumericDefaultIsSubmittedExactlyAsServed runs the whole path -- fetch,
+// decode, confirm, submit -- because the digits were lost in the decoding,
+// before any field was filled: a float64 cannot hold 2^53+1, so the form named
+// a different item than the server did. 1234567 does fit a float64, but
+// fmt.Sprint writes one that size as 1.234567e+06.
+func TestNumericDefaultIsSubmittedExactlyAsServed(t *testing.T) {
+	for _, number := range []string{"9007199254740993", "1234567"} {
+		t.Run(number, func(t *testing.T) {
+			e := newEnv(t, map[string]route{"GET /": {status: 200, body: `{"actions":[{"name":"choose",
+				"method":"POST","href":"/label","fields":[{"name":"item","type":"hidden","value":` + number + `}]}]}`}}, nil)
+			resp, err := httpclient.New().Get(e.backend, "/")
+			if err != nil {
+				t.Fatalf("Get() error = %v", err)
+			}
+			doc := siren.EntityFromJSON(resp.Entity)
+			e.action.Ask(e.backend, doc, "choose")
+			e.action.Answer(true, e.backend, doc)
+
+			// The first body is the GET's, which is always empty.
+			if got := e.sentBodies(); len(got) != 2 || got[1] != "item="+number {
+				t.Errorf("sent bodies = %q, want the form to be %q", got, "item="+number)
+			}
+		})
 	}
 }
 

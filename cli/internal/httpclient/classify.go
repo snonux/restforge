@@ -1,6 +1,7 @@
 package httpclient
 
 import (
+	"bytes"
 	"encoding/json"
 	"fmt"
 	"net/http"
@@ -69,12 +70,22 @@ func serverMessage(entity any) (string, bool) {
 // body also decodes to nil, which is indistinguishable from "not JSON" to
 // the caller -- the same behaviour as the Dart port, where jsonDecode
 // yields Dart's own null for that input.
+//
+// A number stays a json.Number, the digits the server wrote, instead of the
+// float64 json.Unmarshal would make of it. An action sends a field's default
+// back to the server, and an integer past 2^53 rounded to a float64 names a
+// different thing than the one the server offered.
 func parseBody(body []byte) any {
-	if len(body) == 0 {
+	// Only a Decoder can keep numbers, but it stops after the first value:
+	// on its own it would read "404 page not found" as the number 404. Valid
+	// checks the whole body, and rejects an empty one too.
+	if !json.Valid(body) {
 		return nil
 	}
+	decoder := json.NewDecoder(bytes.NewReader(body))
+	decoder.UseNumber()
 	var entity any
-	if err := json.Unmarshal(body, &entity); err != nil {
+	if err := decoder.Decode(&entity); err != nil {
 		return nil
 	}
 	return entity

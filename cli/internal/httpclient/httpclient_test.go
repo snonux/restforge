@@ -17,6 +17,7 @@ package httpclient_test
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
 	"io"
 	"net"
@@ -120,8 +121,8 @@ func TestGetSuccessYieldsParsedDocument(t *testing.T) {
 	if !ok {
 		t.Fatalf("properties is not a map: %#v", entity["properties"])
 	}
-	if props["apiVersion"] != float64(1) {
-		t.Errorf("apiVersion = %v, want 1", props["apiVersion"])
+	if props["apiVersion"] != json.Number("1") {
+		t.Errorf("apiVersion = %#v, want json.Number 1", props["apiVersion"])
 	}
 
 	if got := seenHeader.Get("X-API-Key"); got != testSecret {
@@ -327,6 +328,17 @@ func TestNonJSON200IsParseError(t *testing.T) {
 	be := testBackend(srv)
 
 	_, err := c.Get(be, "/x")
+	if f := asFailure(t, err); f.Kind != failure.Parse {
+		t.Errorf("Kind = %v, want Parse", f.Kind)
+	}
+}
+
+// TestDataAfterTheJSONValueIsParseError guards json.Decoder's trap: it stops
+// after the first value, so on its own it reads this body as the number 404.
+func TestDataAfterTheJSONValueIsParseError(t *testing.T) {
+	srv := newServer(t, jsonHandler(http.StatusOK, "404 page not found"))
+
+	_, err := httpclient.New().Get(testBackend(srv), "/x")
 	if f := asFailure(t, err); f.Kind != failure.Parse {
 		t.Errorf("Kind = %v, want Parse", f.Kind)
 	}

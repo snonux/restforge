@@ -71,7 +71,8 @@ const ActionTimeout = 60 * time.Second
 // HTTPResponse is one successful exchange: the status, the URL it was
 // actually fetched from (after resolution against the backend's base), and
 // the decoded body. See the package comment for why Entity is any, not a
-// siren.Entity.
+// siren.Entity. Every number in it is a json.Number, not a float64 -- see
+// parseBody.
 type HTTPResponse struct {
 	Status int
 	URL    string
